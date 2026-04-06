@@ -1,0 +1,4 @@
+scripts/config.ini
+scripts/cover.png
+__pycache__/
+*.pyc

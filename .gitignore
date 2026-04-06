@@ -1,0 +1,12 @@
+﻿# 凭证文件
+wechat-publisher/scripts/config.ini
+wechat-publisher/scripts/cover.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
